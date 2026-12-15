@@ -18,9 +18,9 @@
 	path = Talleres/OrdenamientosIterativos-AYPR
 	url = https://github.com/JuanGuayazanC/OrdenamientosIterativos-AYPR.git
 	branch = main
-[submodule "Contest/Arenas-AYPR"]
-	path = Contest/Arenas-AYPR
-	url = https://github.com/JuanGuayazanC/Arenas-AYPR.git
+[submodule "Contest/Hola-Mundo-y-Suma-AYPR"]
+	path = Contest/Hola-Mundo-y-Suma-AYPR
+	url = https://github.com/JuanGuayazanC/Hola-Mundo-y-Suma-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Dibujo1-AYPR"]
 	path = TrabajosEnClase/Dibujo1-AYPR
@@ -50,9 +50,9 @@
 	path = TrabajosEnClase/Iniciando-Python-AYPR
 	url = https://github.com/JuanGuayazanC/Iniciando-Python-AYPR.git
 	branch = main
-[submodule "TrabajosEnClase/Ejercicios-Subprogramas-AYPR"]
-	path = TrabajosEnClase/Ejercicios-Subprogramas-AYPR
-	url = https://github.com/JuanGuayazanC/Ejercicios-Subprogramas-AYPR.git
+[submodule "TrabajosEnClase/Subprogramas-con-Funcion-Principal-AYPR"]
+	path = TrabajosEnClase/Subprogramas-con-Funcion-Principal-AYPR
+	url = https://github.com/JuanGuayazanC/Subprogramas-con-Funcion-Principal-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Rectangulo-AYPR"]
 	path = TrabajosEnClase/Rectangulo-AYPR
@@ -70,9 +70,9 @@
 	path = TrabajosEnClase/Matriz-AYPR
 	url = https://github.com/JuanGuayazanC/Matriz-AYPR.git
 	branch = main
-[submodule "TrabajosEnClase/Taller-Strings-AYPR"]
-	path = TrabajosEnClase/Taller-Strings-AYPR
-	url = https://github.com/JuanGuayazanC/Taller-Strings-AYPR.git
+[submodule "TrabajosEnClase/Cadenas-de-Texto-AYPR"]
+	path = TrabajosEnClase/Cadenas-de-Texto-AYPR
+	url = https://github.com/JuanGuayazanC/Cadenas-de-Texto-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Arreglos-AYPR"]
 	path = TrabajosEnClase/Arreglos-AYPR
@@ -94,9 +94,9 @@
 	path = TrabajosEnClase/Numdigitos-AYPR
 	url = https://github.com/JuanGuayazanC/Numdigitos-AYPR.git
 	branch = main
-[submodule "TrabajosEnClase/Taller-Listas-AYPR"]
-	path = TrabajosEnClase/Taller-Listas-AYPR
-	url = https://github.com/JuanGuayazanC/Taller-Listas-AYPR.git
+[submodule "TrabajosEnClase/Listas-AYPR"]
+	path = TrabajosEnClase/Listas-AYPR
+	url = https://github.com/JuanGuayazanC/Listas-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Escalera-AYPR"]
 	path = TrabajosEnClase/Escalera-AYPR
@@ -166,9 +166,9 @@
 	path = Tareas/Secuencias-AYPR
 	url = https://github.com/JuanGuayazanC/Secuencias-AYPR.git
 	branch = main
-[submodule "Parciales/Parcial-Primer-Tercio-AYPR"]
-	path = Parciales/Parcial-Primer-Tercio-AYPR
-	url = https://github.com/JuanGuayazanC/Parcial-Primer-Tercio-AYPR.git
+[submodule "Parciales/Perimetro-y-Division-Segura-AYPR"]
+	path = Parciales/Perimetro-y-Division-Segura-AYPR
+	url = https://github.com/JuanGuayazanC/Perimetro-y-Division-Segura-AYPR.git
 	branch = main
 [submodule "Parciales/Parcial-Segundo-Tercio-AYPR"]
 	path = Parciales/Parcial-Segundo-Tercio-AYPR
