@@ -63,7 +63,7 @@
 	url = https://github.com/JuanGuayazanC/Estructuras-Condicionales-Repetitivas-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Maquinita-de-Monedas-AYPR"]
-	path = TrabajosEnClase/Maquinita-de-Monedas-AYPR
+	path = Talleres/Maquinita-de-Monedas-AYPR
 	url = https://github.com/JuanGuayazanC/Maquinita-de-Monedas-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Matriz-AYPR"]
@@ -71,7 +71,7 @@
 	url = https://github.com/JuanGuayazanC/Matriz-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Cadenas-de-Texto-AYPR"]
-	path = TrabajosEnClase/Cadenas-de-Texto-AYPR
+	path = Talleres/Cadenas-de-Texto-AYPR
 	url = https://github.com/JuanGuayazanC/Cadenas-de-Texto-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Arreglos-AYPR"]
@@ -87,7 +87,7 @@
 	url = https://github.com/JuanGuayazanC/Distancia-Euclidiana-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Binarios-AYPR"]
-	path = TrabajosEnClase/Binarios-AYPR
+	path = Talleres/Binarios-AYPR
 	url = https://github.com/JuanGuayazanC/Binarios-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Numdigitos-AYPR"]
@@ -95,11 +95,11 @@
 	url = https://github.com/JuanGuayazanC/Numdigitos-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Listas-AYPR"]
-	path = TrabajosEnClase/Listas-AYPR
+	path = Talleres/Listas-AYPR
 	url = https://github.com/JuanGuayazanC/Listas-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Escalera-AYPR"]
-	path = TrabajosEnClase/Escalera-AYPR
+	path = Talleres/Escalera-AYPR
 	url = https://github.com/JuanGuayazanC/Escalera-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Algoritmos-de-Busqueda-AYPR"]
@@ -107,7 +107,7 @@
 	url = https://github.com/JuanGuayazanC/Algoritmos-de-Busqueda-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Merge-Sort-AYPR"]
-	path = TrabajosEnClase/Merge-Sort-AYPR
+	path = Talleres/Merge-Sort-AYPR
 	url = https://github.com/JuanGuayazanC/Merge-Sort-AYPR.git
 	branch = main
 [submodule "TrabajosEnClase/Datos-AYPR"]
@@ -178,3 +178,9 @@
 	path = Parciales/Evaluacion-Final-AYPR
 	url = https://github.com/JuanGuayazanC/Evaluacion-Final-AYPR.git
 	branch = main
+[submodule "Tareas/Temperaturas-y-Meseta-Mayor-AYPR"]
+	path = Tareas/Temperaturas-y-Meseta-Mayor-AYPR
+	url = https://github.com/JuanGuayazanC/Temperaturas-y-Meseta-Mayor-AYPR.git
+[submodule "Tareas/Traspuesta-y-Suma-de-Matrices-AYPR"]
+	path = Tareas/Traspuesta-y-Suma-de-Matrices-AYPR
+	url = https://github.com/JuanGuayazanC/Traspuesta-y-Suma-de-Matrices-AYPR.git
