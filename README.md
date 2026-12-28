@@ -13,6 +13,12 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesor:** CLAUDIA PATRICIA CASTAÑEDA BERMÚDEZ  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Fundamentos de Computación  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
